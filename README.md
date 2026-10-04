@@ -1,9 +1,5 @@
 - 👋 Hi, I’m @Sunnatilla-Ismoilov
-- 🏫 Riga Technical University
-- 👨‍🎓 Computer Systems
-- 👀 I’m interested in Software development,
-Cryptocurrency, Metaverse
-- 🌱 I’m currently learning Java and Python
+- 👨🏻‍💻 Software Engineer
 - 📫 sunnatilla.ismailov@gmail.com
 
 <!---
