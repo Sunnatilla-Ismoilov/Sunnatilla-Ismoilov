@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Sunnatilla-Ismoilov
-- 👨🏻‍💻 Software Engineer
+- 👨🏻‍💻 Software Developer
 - 📫 sunnatilla.ismailov@gmail.com
 
 <!---
